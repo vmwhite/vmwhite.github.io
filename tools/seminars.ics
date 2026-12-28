@@ -9,7 +9,7 @@ BEGIN:VEVENT
 SUMMARY:[FAMU-FSU IME] College Closed
 DTSTART;TZID=America/New_York:20270101T000000
 DTEND;TZID=America/New_York:20270101T235900
-DTSTAMP:20261221T205019Z
+DTSTAMP:20261228T215946Z
 UID:ac5d3c35b28078afb84945653b28222a4090837c@vmwhite.github.io
 DESCRIPTION:https://eng.famu.fsu.edu/event/college-closed
 URL:https://eng.famu.fsu.edu/event/college-closed
@@ -18,7 +18,7 @@ BEGIN:VEVENT
 SUMMARY:[FAMU-FSU IME] Classes Begin
 DTSTART;TZID=America/New_York:20270106T080000
 DTEND;TZID=America/New_York:20270106T170000
-DTSTAMP:20261221T205019Z
+DTSTAMP:20261228T215946Z
 UID:1628e64a9f037d1e9715b6297cc4cc569498c79f@vmwhite.github.io
 DESCRIPTION:https://eng.famu.fsu.edu/event/classes-begin
 URL:https://eng.famu.fsu.edu/event/classes-begin
@@ -27,7 +27,7 @@ BEGIN:VEVENT
 SUMMARY:[FAMU-FSU IME] Q&A Welcome Week
 DTSTART;TZID=America/New_York:20270106T090000
 DTEND;TZID=America/New_York:20270106T160000
-DTSTAMP:20261221T205019Z
+DTSTAMP:20261228T215946Z
 UID:70d8f691141b635a53288a9ccfb9974a9dac0203@vmwhite.github.io
 DESCRIPTION:https://eng.famu.fsu.edu/event/qa-welcome-week-0
 URL:https://eng.famu.fsu.edu/event/qa-welcome-week-0
@@ -36,7 +36,7 @@ BEGIN:VEVENT
 SUMMARY:[FAMU-FSU IME] Scopus and IEEE Xplore for Graduate Students
 DTSTART;TZID=America/New_York:20270112T150000
 DTEND;TZID=America/New_York:20270112T160000
-DTSTAMP:20261221T205019Z
+DTSTAMP:20261228T215946Z
 UID:247a54ced2b79414d139cc8717f82ff1bf4b9d36@vmwhite.github.io
 DESCRIPTION:https://eng.famu.fsu.edu/event/scopus-and-ieee-xplore-graduate
  -students
@@ -47,7 +47,7 @@ BEGIN:VEVENT
 SUMMARY:[FAMU-FSU IME] Building C Groundbreaking Event
 DTSTART;TZID=America/New_York:20270113T160000
 DTEND;TZID=America/New_York:20270113T170000
-DTSTAMP:20261221T205019Z
+DTSTAMP:20261228T215946Z
 UID:256f99b33a12295ff1a65692b2bf3a29fa6dd78f@vmwhite.github.io
 DESCRIPTION:https://eng.famu.fsu.edu/event/building-c-groundbreaking-event
 URL:https://eng.famu.fsu.edu/event/building-c-groundbreaking-event
@@ -56,7 +56,7 @@ BEGIN:VEVENT
 SUMMARY:[FAMU-FSU IME] MLK Holiday
 DTSTART;TZID=America/New_York:20270118T000000
 DTEND;TZID=America/New_York:20270118T235900
-DTSTAMP:20261221T205019Z
+DTSTAMP:20261228T215946Z
 UID:c91999a81461b932752e48280de845adc12fc516@vmwhite.github.io
 DESCRIPTION:https://eng.famu.fsu.edu/event/mlk-holiday
 URL:https://eng.famu.fsu.edu/event/mlk-holiday
@@ -66,7 +66,7 @@ SUMMARY:[FSU AI Events] AI-Powered Tools for Literature Review\, Part I: F
  oundations - Tools\, Limits\, and Disclosure
 DTSTART:20270113T230000Z
 DTEND:20270114T000000Z
-DTSTAMP:20261221T205019Z
+DTSTAMP:20261228T215946Z
 UID:3b6b2c1da4254975c1f1c7b08b697576d71183bd@vmwhite.github.io
 DESCRIPTION:https://calendar.fsu.edu/event/S27-AITools-Jan13
 URL:https://calendar.fsu.edu/event/S27-AITools-Jan13
@@ -74,7 +74,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[FSU AI Events] AI Day in the Capital
 DTSTART;VALUE=DATE:20270122
-DTSTAMP:20261221T205019Z
+DTSTAMP:20261228T215946Z
 UID:ebc82e6c273d1b695e1d7eee28eca219898e9e63@vmwhite.github.io
 DESCRIPTION:https://calendar.fsu.edu/event/ai-day-in-the-capital-6154
 URL:https://calendar.fsu.edu/event/ai-day-in-the-capital-6154
@@ -83,7 +83,7 @@ BEGIN:VEVENT
 SUMMARY:[FSU AI Events] Virtual Workshop: Leveraging AI for Career Success
 DTSTART:20270128T220000Z
 DTEND:20270128T230000Z
-DTSTAMP:20261221T205019Z
+DTSTAMP:20261228T215946Z
 UID:fbcbdcc76a90e1bc755b0578e6d24dad82c11e2b@vmwhite.github.io
 DESCRIPTION:https://calendar.fsu.edu/event/virtual-workshop-leveraging-ai-
  for-career-success-9756
@@ -95,7 +95,7 @@ SUMMARY:[FSU AI Events] AI-Powered Tools for Literature Review\, Part II:
  Hands-on Practice with Your Research Question
 DTSTART:20270203T230000Z
 DTEND:20270204T000000Z
-DTSTAMP:20261221T205019Z
+DTSTAMP:20261228T215946Z
 UID:bce6be382e5dea30be4c0e93d924ad400cfb340e@vmwhite.github.io
 DESCRIPTION:https://calendar.fsu.edu/event/S27-AI-tools2-Feb3
 URL:https://calendar.fsu.edu/event/S27-AI-tools2-Feb3
@@ -105,7 +105,7 @@ SUMMARY:[FSU AI Events] AI in Action: Real World Applications — Hosted b
  y Citi
 DTSTART:20270309T210000Z
 DTEND:20270309T220000Z
-DTSTAMP:20261221T205019Z
+DTSTAMP:20261228T215946Z
 UID:ea24250fc19400fd88934ed6b6a0758ad70b5072@vmwhite.github.io
 DESCRIPTION:https://calendar.fsu.edu/event/ai-in-action-real-world-applica
  tions-hosted-by-citi-202
@@ -117,7 +117,7 @@ SUMMARY:[FSU AI Events] AI-Powered Tools for Literature Review\, Part II:
  Hands-on Practice with Your Research Question
 DTSTART:20270323T150000Z
 DTEND:20270323T160000Z
-DTSTAMP:20261221T205019Z
+DTSTAMP:20261228T215946Z
 UID:0b4c9d06f7ae4e7fc19c781bf87c2092b6a09bf1@vmwhite.github.io
 DESCRIPTION:https://calendar.fsu.edu/event/S27-AITools-Part2-Mar23
 URL:https://calendar.fsu.edu/event/S27-AITools-Part2-Mar23
@@ -126,7 +126,7 @@ BEGIN:VEVENT
 SUMMARY:[FSU AI Events] Virtual Event: Leveraging AI for Career Success
 DTSTART:20270407T160000Z
 DTEND:20270407T170000Z
-DTSTAMP:20261221T205019Z
+DTSTAMP:20261228T215946Z
 UID:320907948cf9d200c9ec1515e707fda45f279f1c@vmwhite.github.io
 DESCRIPTION:https://calendar.fsu.edu/event/virtual-event-leveraging-ai-for
  -career-success
@@ -137,7 +137,7 @@ BEGIN:VEVENT
 SUMMARY:[FSU AI Events] Data at Your Desk Series: Using AI on the HPC
 DTSTART:20270413T190000Z
 DTEND:20270413T200000Z
-DTSTAMP:20261221T205019Z
+DTSTAMP:20261228T215946Z
 UID:6edec638740fb368f8d67dc59b7940ae30c43670@vmwhite.github.io
 DESCRIPTION:https://calendar.fsu.edu/event/S27-AI-HPC-Apr13
 URL:https://calendar.fsu.edu/event/S27-AI-HPC-Apr13
@@ -146,7 +146,7 @@ BEGIN:VEVENT
 SUMMARY:[ICON-Health Events] ICON-Health Eminent Scholar Seminar Series Fe
  aturing Bruce Y. Lee\, MD\, MBA
 DTSTART;VALUE=DATE:20271202
-DTSTAMP:20261221T205019Z
+DTSTAMP:20261228T215946Z
 UID:456409d17462f8ec95d1b6a4329b8bd75d6dff93@vmwhite.github.io
 DESCRIPTION:https://icon.fsu.edu/events-convenings
 URL:https://icon.fsu.edu/events-convenings
